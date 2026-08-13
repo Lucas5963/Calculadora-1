@@ -5,7 +5,7 @@
   --muted: #98a0a6;
   --accent: #6ad1ff;
   --radius: 12px;
-  --maxwidth: 420px;
+  --maxwidth: 500px;
 }
 
 * {
@@ -21,7 +21,8 @@ body {
   gap: 10%;
   margin: 0;
   font-family: Inter, system-ui, sans-serif;
-  background: linear-gradient(0deg,rgba(67, 23, 92, 1) 0%, rgba(27, 21, 84, 1) 100%);
+  background: url('https://wallpapercave.com/wp/wp12199523.jpg') no-repeat center center, #6DB3F2;
+  background-size: cover;
   color: #e6eef3;
   display: flex;
   align-items: center;
@@ -31,11 +32,11 @@ body {
 
 .card {
   width: 100%;
-  max-width: var(--maxwidth);
-  background: var(--card);
-  border-radius: var(--radius);
-  padding: 24px;
-  box-shadow: 0 6px 24px rgba(2, 6, 10, 0.6);
+    max-width: var(--maxwidth);
+    background: rgb(2 4 10 / 66%);
+    border-radius: var(--radius);
+    padding: 24px;
+    box-shadow: 0 6px 24px rgba(2, 6, 10, 0.6);
 }
 
 h1 {
@@ -51,14 +52,14 @@ label {
 }
 
 input {
-  width: 100%;
-  padding: 12px;
-  border-radius: 8px;
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  background: transparent;
-  color: inherit;
-  font-size: 1rem;
-  text-align: center;
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: transparent;
+    color: #00ff22;
+    font-size: 1rem;
+    text-align: center;
 }
 
 .buttons {
@@ -107,8 +108,9 @@ button:hover {
 }
 
 .value {
-  font-size: 1.5rem;
-  font-weight: 700;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #00ff00;
 }
 
 /* Estilização do footer */
