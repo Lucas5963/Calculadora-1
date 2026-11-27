@@ -1,60 +1,111 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
-
+<html lang="pt-BR" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Calculadora</title>
+  <meta name="theme-color" content="#0b1220">
+  <meta name="description" content="Calculadoras de porcentagem e giro, rápidas e práticas.">
+  <title>Calculadoras Pro</title>
   <link rel="icon" type="image/png" href="img/calculator.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  <!-- CARD 1: PORCENTAGEM -->
-  <main class="card">
-    <h1>Calculadora de Porcentagem</h1>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
 
-    <label for="valor">Insira o Valor:</label>
-    <input type="number" id="valor" placeholder="Ex: 2.99 ou 100.00" min="0" step="0.01" autofocus>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Calculadoras Pro - início">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="5" y="3" width="14" height="18" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M8 7h8M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01M8.5 15.5h.01M12 15.5h.01M15.5 15.5h.01" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand-copy">
+          <strong>Calculadoras<span>Pro</span></strong>
+          <small>Ferramentas rápidas e práticas</small>
+        </span>
+      </a>
 
-    <div class="buttons">
-      <button id="btn50">50%</button>
-      <button id="btn30">30%</button>
-    </div>
-
-    <div id="resultado" class="result">
-      <div class="desc">O resultado aparecerá aqui.</div>
-      <div class="value"></div>
-    </div>
-  </main>
-
-  <!-- CARD 2: GIRO -->
-  <main class="card">
-    <h1>Calculadora de Giro</h1>
-
-    <label for="valorGiro">Insira o Valor:</label>
-    <input type="number" id="valorGiro" placeholder="Ex: 0.033 ou 0.066" min="0" step="0.01">
-
-    <div class="buttons">
-      <button id="btnGiro">Calcular Giro</button>
-    </div>
-
-    <div id="resultadoGiro" class="result">
-      <div class="desc">O resultado aparecerá aqui.</div>
-      <div class="value"></div>
-    </div>
-  </main>
-
-  <footer>
-    <div class="footer-content">
-      <p>&copy; 2025 Calculadoras. Todos os direitos reservados.</p>
-      <div class="footer-links">
-        <a href="https://lucas5963.github.io/Social-midias/">Contato</a>
+      <div class="topbar-actions">
+        <span class="status"><i></i> Pronto para calcular</span>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Ativar tema claro" title="Alternar tema">
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8 8.6 8.6 0 1 0 20.2 15.2Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
       </div>
-    </div>
-  </footer>
+    </header>
+
+    <main>
+      <section class="intro">
+        <div class="eyebrow"><span></span> CENTRAL DE CÁLCULOS</div>
+      </section>
+
+      <section class="calculator-grid" aria-label="Calculadoras disponíveis">
+        <article class="calculator-card">
+          <div class="card-heading">
+            <div class="card-icon percent-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M19 5 5 19M7.5 9a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5ZM16.5 20a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+            </div>
+            <div><span class="card-kicker">FERRAMENTA 01</span><h2>Calculadora de Porcentagem</h2></div>
+          </div>
+          <p class="card-description">Calcule metade do valor ou aplique 30% de desconto.</p>
+
+          <label for="valor">Insira o valor</label>
+          <div class="input-wrap">
+            <span class="input-prefix">R$</span>
+            <input type="number" id="valor" placeholder="Ex.: 2,99 ou 100,00" min="0" step="0.01" inputmode="decimal">
+          </div>
+
+          <div class="button-row">
+            <button class="action-button secondary" id="btn50" type="button">50%</button>
+            <button class="action-button primary" id="btn30" type="button">30% de desconto</button>
+          </div>
+
+          <div id="resultado" class="result-panel" aria-live="polite">
+            <div class="result-top"><span class="result-label">RESULTADO</span><span class="result-chip">Aguardando</span></div>
+            <div class="desc">O resultado aparecerá aqui.</div>
+            <div class="value">—</div>
+          </div>
+        </article>
+
+        <article class="calculator-card">
+          <div class="card-heading">
+            <div class="card-icon giro-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M20 7v5h-5M4 17v-5h5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.6 9A7 7 0 0 1 18 6.5L20 12M4 12l2 5.5A7 7 0 0 0 18.4 15" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div><span class="card-kicker">FERRAMENTA 02</span><h2>Calculadora de Giro</h2></div>
+          </div>
+          <p class="card-description">Calcule o giro multiplicando o valor informado por 30.</p>
+
+          <label for="valorGiro">Insira o valor</label>
+          <div class="input-wrap">
+            <span class="input-prefix">Nº</span>
+            <input type="number" id="valorGiro" placeholder="Ex.: 0.033 ou 0.066" min="0" step="any" inputmode="decimal">
+          </div>
+
+          <div class="button-row">
+            <button class="action-button primary full-button" id="btnGiro" type="button">Calcular giro <span aria-hidden="true">→</span></button>
+          </div>
+
+          <div id="resultadoGiro" class="result-panel" aria-live="polite">
+            <div class="result-top"><span class="result-label">RESULTADO</span><span class="result-chip">Aguardando</span></div>
+            <div class="desc">O resultado aparecerá aqui.</div>
+            <div class="value">—</div>
+          </div>
+        </article>
+      </section>
+
+      <div class="bottom-note"><span class="shield">✓</span> Cálculos rápidos, simples e sem complicação.</div>
+    </main>
+
+    <footer>
+      <span>© <span id="year"></span> Calculadoras Pro. Todos os direitos reservados.</span>
+      <a href="https://lucas5963.github.io/Social-midias/" target="_blank" rel="noopener noreferrer">Contato <span aria-hidden="true">↗</span></a>
+    </footer>
+  </div>
 
   <script src="script.js"></script>
 </body>
-
 </html>
