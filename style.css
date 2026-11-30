@@ -54,7 +54,7 @@ button { -webkit-tap-highlight-color: transparent; }
 .ambient-two { background: #00bca9; right: -250px; bottom: 0; }
 
 .app-shell { width: min(1120px, calc(100% - 48px)); margin: 0 auto; }
-.topbar { min-height: 88px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--border); }
+.topbar {min-height: 40px;display: flex;align-items: center;justify-content: space-between;border-bottom: 1px solid var(--border);}
 .brand { display: inline-flex; align-items: center; gap: 12px; color: var(--text); text-decoration: none; }
 .brand-mark { width: 43px; height: 43px; display: grid; place-items: center; border: 1px solid rgba(54,165,255,.32); border-radius: 13px; background: var(--accent-soft); color: var(--accent); }
 .brand-mark svg { width: 23px; height: 23px; }
@@ -72,10 +72,10 @@ button { -webkit-tap-highlight-color: transparent; }
 :root[data-theme="light"] .sun-icon { display: none; }
 :root[data-theme="light"] .moon-icon { display: block; }
 
-main { padding: 68px 0 42px; }
+main {padding: 30px 0 42px;}
 .intro { text-align: center; margin: 0 auto 42px; animation: rise-in .65s ease both; }
-.eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--accent); font-size: 50px; font-weight: 700; letter-spacing: 2px; }
-.eyebrow span { width: 20px; height: 20px; border-radius: 50%; background: var(--accent-2); box-shadow: 0 0 12px var(--accent-2); }
+.eyebrow {display: inline-flex;align-items: center;gap: 9px;color: var(--accent);font-size: 10px;font-weight: 700;letter-spacing: 2px;}
+.eyebrow span {width: 10px;height: 10px;border-radius: 72%;background: var(--accent-2);box-shadow: 0 0 12px var(--accent-2);}
 h1 { margin: 15px 0 10px; font: 800 clamp(30px, 5vw, 44px)/1.15 "Manrope", sans-serif; letter-spacing: -1.8px; }
 h1 span { color: var(--accent); }
 .intro p { margin: 0; color: var(--muted); font-size: 14px; }
@@ -123,7 +123,7 @@ input[type=number] { -moz-appearance: textfield; }
 .result-panel.show .result-chip { color: var(--success); background: rgba(39,217,154,.10); }
 .bottom-note { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 28px; color: var(--muted); font-size: 11px; }
 .shield { display: grid; width: 17px; height: 17px; place-items: center; border-radius: 50%; color: var(--success); background: rgba(39,217,154,.12); font-size: 11px; font-weight: 700; }
-footer { min-height: 72px; display: flex; justify-content: space-between; align-items: center; gap: 14px; border-top: 1px solid var(--border); color: var(--muted-2); font-size: 11px; }
+footer {min-height: 40px;display: flex;justify-content: space-between;align-items: center;gap: 14px;border-top: 1px solid var(--border);color: var(--muted-2);font-size: 11px;}
 footer a { color: var(--muted); text-decoration: none; transition: color .2s; }
 footer a:hover { color: var(--accent); }
 
